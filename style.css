@@ -1,0 +1,127 @@
+@charset "utf-8";
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body,html{
+    height: 100%;
+}
+body{
+    background-color: rgb(211, 210, 210);
+    font-family: "Trebuchet MS", Helvetica, sans-serif;    
+}
+header{
+    background-color: #E3502C;
+    text-align: center;
+    padding: 10px;
+}
+h1{
+    display: inline-block;
+    padding-bottom: 15px;
+}
+
+nav ul li{
+    display: inline;
+}
+nav a{
+    font-size: 1.2em;
+    text-decoration: none;
+    color: white;
+    font-weight: bolder;
+    text-shadow: .5px .5px rgb(131, 131, 131);
+    display: inline;
+    margin: 10px;
+    transition: color .5s, background-color .5s;
+}
+nav a:hover{
+    border-radius: 5px;
+    color:#E3502C ;
+    background-color: aliceblue;
+    padding: 5px;
+    margin: 5px;
+}
+main{
+    padding: 10px;
+    width: 80%;
+    margin: auto;
+}
+article{
+    margin: 10px;
+    background-color: white;
+    padding: 10px;
+    width: 70%;
+    float: left;
+    text-align: justify;
+    border-radius: 10px;
+
+}
+article h2{
+    
+    color: rgb(255, 208, 0);
+    text-shadow: 0.5px 0.5px 1px rgb(49, 49, 49);
+    margin: 5px;
+}
+article p{
+    text-indent: 30px;
+}
+.data {
+    font-size: 0.8em;
+}
+img{
+    width: 90%;
+    padding: 10px;
+}
+section{
+    margin-top: 0px;
+    float: right;
+    width: 20%;
+    min-width: 200px;
+}
+div{   
+    margin: 15px;
+    background: white;;
+}
+div a{
+    color:rgb(228, 187, 8);
+    font-weight: bold;
+    text-decoration: none;
+    padding: 5px;
+}
+div p{
+    padding: 5px;
+    
+}
+div a:hover{
+    color: black;
+}
+div ul{
+    list-style-type: none;
+    padding: 5px;
+}
+div ul li{
+    color: rgb(255, 208, 0);
+    text-shadow: 0.5px 0.5px rgb(236, 233, 181);
+    font-weight: bolder;
+    margin: 5px;
+}
+div h3{
+    background-color: rgb(184, 183, 183);
+    color: rgb(63, 63, 63);
+    padding: 5px;
+}
+footer{
+    background-color: rgba(128, 128, 128, 0.795);
+    margin:0px auto;
+    width: 100%;
+    padding: 10px;
+    font-size: 1.2em;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: .5px .5px 3px rgb(59, 59, 59);    
+    border-radius: 10px;
+    clear: both;
+    
+}
+
