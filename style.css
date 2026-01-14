@@ -124,4 +124,22 @@ footer{
     clear: both;
     
 }
+@media (max-width:576px) {
+    main{
+        width: 100%;
+        padding: 0;
+    }
+    #lado{
+        display: none;
+    }
+    article{
+        width: 100%;
+        margin: 10px 0;
+        border-radius: 0;
+    }
+    footer{
+        border-radius: 0;
+    }
+
+}
 
